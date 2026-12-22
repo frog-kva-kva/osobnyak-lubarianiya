@@ -118,3 +118,31 @@ input[type=range]{accent-color:#fff}
 .role-count-total{grid-column:1/-1;margin:4px 0 0;color:#bbb;font:12px "Trebuchet MS",Arial,sans-serif;text-align:right}
 .role-count-total.is-over{color:#fff;font-weight:700;text-decoration:underline}
 @media(max-width:520px){#rolePreview{grid-template-columns:1fr;gap:6px}.role-count-row{padding:8px 10px}.role-count-total{text-align:left}}
+
+
+/* Выравнивание панели настройки ролей */
+#setupScreen .setup-door-layout{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;gap:14px!important;width:100%!important;max-width:760px!important;margin:0 auto!important;padding:18px 14px 28px!important}
+#setupScreen .setup-door-title{width:100%;margin:0!important;justify-content:center}
+#setupScreen .setup-plaque{display:block!important;width:100%!important;max-width:680px!important;max-height:calc(100svh - 112px)!important;overflow-y:auto!important;padding:18px!important}
+#setupScreen .setup-option{width:100%;min-width:0;margin:0!important;padding:13px 0!important}
+#setupScreen .setup-option h3{margin:0 0 11px!important;line-height:1.35!important}
+#setupScreen .role-presets{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:7px!important;width:100%!important}
+#setupScreen .role-presets .choice-button{min-width:0!important;padding:9px 5px!important;white-space:normal!important;line-height:1.2!important}
+#setupScreen #rolePreview.game-role-custom{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch!important;gap:7px!important;width:100%!important;margin:10px 0 0!important}
+#setupScreen #rolePreview .role-count-row{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;width:100%!important;min-width:0!important;min-height:42px!important;margin:0!important;padding:7px 9px!important;box-sizing:border-box!important}
+#setupScreen #rolePreview .role-count-row strong{display:block!important;min-width:0!important;overflow-wrap:anywhere!important;font-size:12px!important;line-height:1.25!important}
+#setupScreen #rolePreview .role-count-row input{flex:0 0 48px!important;width:48px!important;min-width:48px!important;height:30px!important;margin:0!important;padding:3px!important;box-sizing:border-box!important}
+#setupScreen #rolePreview .citizen-count-row{grid-column:1/-1!important}
+#setupScreen #rolePreview .role-count-total{grid-column:1/-1!important;margin:3px 0 0!important;line-height:1.4!important}
+#setupScreen .setup-actions{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important;width:100%!important;margin-top:16px!important}
+#setupScreen .setup-actions button{width:100%!important;min-width:0!important;margin:0!important}
+#setupScreen .game-error{margin:10px 0 0!important;text-align:center}
+@media(max-width:520px){
+ #setupScreen .setup-door-layout{padding:10px 10px 22px!important;gap:10px!important}
+ #setupScreen .setup-plaque{padding:13px 11px!important;max-height:calc(100svh - 92px)!important}
+ #setupScreen .role-presets{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important}
+ #setupScreen .role-presets .choice-button{font-size:11px!important;padding:8px 3px!important}
+ #setupScreen #rolePreview.game-role-custom{grid-template-columns:1fr!important;gap:6px!important}
+ #setupScreen #rolePreview .role-count-row{min-height:40px!important;padding:6px 9px!important}
+ #setupScreen .setup-actions{grid-template-columns:1fr!important}
+}
