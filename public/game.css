@@ -146,3 +146,13 @@ input[type=range]{accent-color:#fff}
  #setupScreen #rolePreview .role-count-row{min-height:40px!important;padding:6px 9px!important}
  #setupScreen .setup-actions{grid-template-columns:1fr!important}
 }
+
+
+/* Удобные стрелки изменения количества карточек */
+#setupScreen #rolePreview .role-count-row{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important}
+.role-stepper{display:flex;flex:0 0 auto;align-items:center;gap:5px}
+.role-stepper-button{display:grid;place-items:center;width:34px;height:34px;padding:0;background:#171717;color:#fff;border:1px dashed #eee;border-radius:2px;font:700 22px/1 Arial,sans-serif;cursor:pointer;touch-action:manipulation}
+.role-stepper-button:active{background:#eee;color:#111;transform:scale(.94)}
+.role-stepper-button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.role-stepper-value{display:grid;place-items:center;min-width:24px;color:#fff;font:700 16px "Trebuchet MS",Arial,sans-serif;font-variant-numeric:tabular-nums}
+@media(max-width:520px){.role-stepper{gap:4px}.role-stepper-button{width:36px;height:36px}.role-stepper-value{min-width:22px}}
