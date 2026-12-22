@@ -88,3 +88,20 @@ input[type=range]{accent-color:#fff}
 .game-result h2,.game-result p,.end-ornament,.eyebrow{color:#fff!important}
 #setupScreen .setup-option:nth-child(4){display:none!important}
 @media(max-width:700px){.setup-door-layout{padding:12px}.setup-plaque{padding:16px 14px}.game-person{min-height:170px!important}.portrait-art{height:100px!important}}
+
+
+/* Хроника вместо пустого чата знакомства */
+.chronicle-panel{width:min(920px,100%);margin:22px auto 18px;padding:14px 16px;background:#101010;border:2px dashed #aaa;border-radius:2px;color:#f5f5f0;box-shadow:none}
+.chronicle-heading{display:flex;align-items:center;justify-content:center;gap:14px;border-bottom:1px dashed #666;padding:2px 0 10px}
+.chronicle-heading h3{margin:0;color:#fff;font:700 19px "Trebuchet MS",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.chronicle-heading span{color:#bbb}
+.chronicle-caption{margin:9px 0 12px;text-align:center;color:#aaa;font:12px "Trebuchet MS",Arial,sans-serif}
+.chronicle-list{display:flex;flex-direction:column;gap:0;max-height:34vh;overflow-y:auto;overscroll-behavior:contain}
+.chronicle-entry{padding:10px 4px;border-bottom:1px solid #444}
+.chronicle-entry:last-child{border-bottom:0}
+.chronicle-entry small{display:block;margin-bottom:4px;color:#aaa;font:11px "Trebuchet MS",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.chronicle-entry p{margin:0;color:#f1f1ed;font:15px/1.5 "Trebuchet MS",Arial,sans-serif}
+.chronicle-entry.is-personal{border-left:2px solid #eee;padding-left:10px;background:linear-gradient(90deg,#ffffff0b,transparent)}
+.chronicle-entry.is-personal small{color:#eee}
+.chronicle-empty{margin:12px 0;color:#aaa;text-align:center;font:14px/1.5 "Trebuchet MS",Arial,sans-serif}
+@media(max-width:700px){.chronicle-panel{margin:16px auto;padding:12px 10px}.chronicle-list{max-height:32vh}.chronicle-entry p{font-size:14px}}
