@@ -26,3 +26,65 @@
 .end-scene{display:grid;place-items:center;padding:25px;background:linear-gradient(#242a5555,#171b3a99),url('/images/mansion-hall.svg') center/cover}.game-result{width:min(800px,100%);padding:clamp(24px,4vw,50px);text-align:center;background:linear-gradient(#f4eaf0f5,#ddd1e8f5);border:2px solid #c5a4d0;border-radius:18px;box-shadow:0 0 0 6px #35375f99,0 20px 70px #090b25cc;color:#3a3355}.end-ornament{margin:12px;color:#9278a8;font-size:24px}.game-result h2{margin:0;color:#383353;font:500 40px var(--display)}.game-result p{color:#6b5d80;font:16px/1.6 var(--body)}.game-result .game-roster{max-height:45vh;overflow:auto}.game-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 @media(max-width:700px){.road-scene{justify-content:center;padding:14px;background-position:38% center}.menu-composition{width:min(410px,calc(100% - 24px));min-height:540px;margin:0;padding:35px 28px}.menu-plaque{padding:28px 12px}.scene-button{min-height:50px}.setup-door-layout{min-height:calc(100svh - 14px);padding:32px 22px 22px}.setup-plaque{max-height:calc(100svh - 165px);padding:10px 16px}.setup-option{padding:9px 0}.game-role-custom{grid-template-columns:1fr 1fr}.app-page{align-items:flex-start;padding:12px}.page-wrap{max-height:none;width:100%;padding:20px 14px}.hall-gallery{grid-template-columns:1fr;max-width:470px;margin:auto}.hall-frame{min-height:180px}.room-scene-note{margin-top:clamp(150px,27vh,250px)}.room-collection-wrap{padding:14px 10px}.room-collection{grid-template-columns:repeat(2,minmax(0,1fr))}.settings-ledger{padding:6px 12px}.setting-row{grid-template-columns:35px 1fr auto;gap:8px;padding:16px 0}.setting-row strong{font-size:18px}.game-roster{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.game-person{min-height:165px;padding:9px 6px}.portrait-art{height:100px}.door-roster .game-person{min-height:175px}.door-roster .portrait-art{height:110px}.dream-note{padding:30px 25px;min-height:170px}.game-chat{flex-direction:column}}
 @media(orientation:landscape) and (min-width:701px){.menu-composition{width:min(420px,36vw);min-height:min(650px,94svh);margin-right:4vw}.menu-plaque{padding:22px 14px}.setup-door-layout{width:min(900px,86vw);min-height:calc(100svh - 24px);padding:30px 65px}.setup-plaque{max-width:760px;display:grid;grid-template-columns:1fr 1fr;column-gap:26px;max-height:calc(100svh - 160px)}.setup-option:nth-child(3),.setup-option:nth-child(4){grid-column:1/-1}.game-role-custom{grid-template-columns:repeat(3,minmax(0,1fr))}.app-page{align-items:center}.page-wrap{max-height:calc(100svh - 42px)}}
+
+/* Чистый игровой запуск: главное меню и дополнительные комнаты больше не показываются. */
+#menuScreen,#continueScreen,#roomScreen,#settingsScreen{display:none!important}
+
+/* === Чёрно-белая стилистика карточек пользователя === */
+:root{color-scheme:dark;--night:#090909;--blue:#111;--blue2:#222;--lav:#eee;--lilac:#fff;--paper:#f5f5f0;--paper2:#d9d9d4;--gold:#fff;--gold2:#ddd;--serif:"Comic Sans MS","Trebuchet MS",Georgia,serif;--display:"Comic Sans MS","Trebuchet MS",Georgia,serif;--body:"Trebuchet MS",Arial,sans-serif}
+html,body,#game-root,#game,.game-shell,.game-panel{background:#090909!important;color:#f5f5f0!important}
+body{background-color:#090909!important}
+.game-screen{background-color:#090909!important;color:#f5f5f0!important}
+#menuScreen,#continueScreen,#roomScreen,#settingsScreen{display:none!important}
+#setupScreen,#playScreen,#endScreen{background:#090909!important}
+#setupScreen:before,#playScreen:before,#endScreen:before{background:
+ radial-gradient(ellipse at 18% 22%,#ffffff0b 0 1px,transparent 2px),
+ radial-gradient(ellipse at 72% 68%,#ffffff0a 0 1px,transparent 2px),
+ repeating-linear-gradient(3deg,transparent 0 7px,#ffffff05 8px,transparent 9px 15px)!important;
+}
+.setup-door-layout{width:min(900px,100%);min-height:100svh;padding:20px;justify-content:center;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+.setup-door-title{margin:0 0 18px}
+.setup-door-title h2{color:#f5f5f0!important;font:700 clamp(28px,5vw,44px)/1.1 "Comic Sans MS","Trebuchet MS",sans-serif!important;letter-spacing:.08em;text-transform:uppercase;text-shadow:2px 2px 0 #555!important}
+.setup-door-title span{color:#fff!important}
+.setup-plaque{width:min(680px,100%);max-height:calc(100svh - 110px);overflow:auto;padding:22px 24px;background:#111!important;color:#f5f5f0!important;border:3px dashed #eee!important;border-radius:3px!important;outline:1px solid #777;outline-offset:6px;box-shadow:inset 0 0 0 5px #111, inset 0 0 0 6px #777!important}
+.setup-option{border-bottom:1px dashed #777!important}
+.setup-option h3{color:#fff!important;font:700 17px "Comic Sans MS","Trebuchet MS",sans-serif!important;letter-spacing:.04em}
+.choice-button,.game-primary,.game-secondary{color:#fff!important;background:#151515!important;border:2px dashed #eee!important;border-radius:2px!important;box-shadow:none!important;font-family:"Comic Sans MS","Trebuchet MS",sans-serif!important}
+.choice-button.is-active,.game-primary{background:#eee!important;color:#111!important;border:2px solid #fff!important}
+.choice-button:disabled{opacity:.35}
+.player-count-line strong,.player-count-line span{color:#fff!important}
+input[type=range]{accent-color:#fff}
+.role-toggle{color:#eee!important}
+.role-toggle input{accent-color:#fff}
+.theme-choice{background:#111!important;color:#fff!important;border:2px dashed #ddd!important;border-radius:2px!important}
+.theme-art{filter:grayscale(1);border:1px solid #fff}
+.theme-copy strong{color:#fff!important}
+.theme-check{color:#fff!important}
+.door-welcome{display:none!important}
+.play-scene{padding:18px;background:#090909!important}
+.play-scene:before,.play-scene.phase-night:before,.play-scene.phase-day:before{background:
+ radial-gradient(ellipse at 25% 30%,#ffffff0a,transparent 42%),
+ repeating-linear-gradient(0deg,#ffffff03 0 1px,transparent 1px 5px)!important}
+.game-topline{color:#eee!important;border-bottom:1px dashed #aaa!important}
+.game-phase-title{color:#fff!important;background:#111!important;border:2px dashed #eee!important;border-radius:2px!important;box-shadow:none!important;font:700 clamp(24px,4vw,36px) "Comic Sans MS","Trebuchet MS",sans-serif!important;text-transform:uppercase}
+.game-story,.game-field,.game-field label,.game-muted{color:#eee!important;text-shadow:none!important}
+.game-log{background:#111!important;border:2px dashed #aaa!important;border-radius:2px!important;color:#fff!important;box-shadow:none!important}
+.game-line,.game-line strong{color:#fff!important;border-color:#555!important}
+.game-line small{color:#aaa!important}
+.game-chat-input{background:#111!important;color:#fff!important;border:1px dashed #eee!important;border-radius:2px!important}
+.game-hint{background:#171717!important;color:#fff!important;border:1px dashed #ddd!important;border-radius:2px!important}
+.game-roster{gap:16px}
+.game-person{min-height:210px!important;padding:12px 10px!important;color:#fff!important;background:#101010!important;border:3px dashed #eee!important;border-radius:3px!important;outline:1px solid #777!important;outline-offset:3px!important;box-shadow:none!important}
+.game-person:before{color:#fff!important}
+.portrait-art{height:130px!important;color:#fff!important;background:#090909!important;border:1px solid #ddd!important;border-radius:2px!important;font:700 42px "Comic Sans MS","Trebuchet MS",sans-serif!important}
+.game-person strong{color:#fff!important;font:700 16px "Comic Sans MS","Trebuchet MS",sans-serif!important}
+.game-person>span:last-child,.person-number{color:#bbb!important}
+.game-person.selected{background:#252525!important;outline:3px solid #fff!important;outline-offset:4px!important}
+.game-person:disabled{filter:grayscale(1);opacity:.4}
+.dream-note{background:#111!important;color:#fff!important;border:2px dashed #eee!important;border-radius:2px!important;box-shadow:none!important;transform:rotate(-.3deg)}
+.dream-note:before,.dream-note small,.dream-note p{color:#fff!important}
+.end-scene{background:#090909!important}
+.game-result{background:#111!important;color:#fff!important;border:3px dashed #eee!important;border-radius:2px!important;box-shadow:none!important}
+.game-result h2,.game-result p,.end-ornament,.eyebrow{color:#fff!important}
+#setupScreen .setup-option:nth-child(4){display:none!important}
+@media(max-width:700px){.setup-door-layout{padding:12px}.setup-plaque{padding:16px 14px}.game-person{min-height:170px!important}.portrait-art{height:100px!important}}
