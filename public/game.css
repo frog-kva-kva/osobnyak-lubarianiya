@@ -156,3 +156,14 @@ input[type=range]{accent-color:#fff}
 .role-stepper-button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .role-stepper-value{display:grid;place-items:center;min-width:24px;color:#fff;font:700 16px "Trebuchet MS",Arial,sans-serif;font-variant-numeric:tabular-nums}
 @media(max-width:520px){.role-stepper{gap:4px}.role-stepper-button{width:36px;height:36px}.role-stepper-value{min-width:22px}}
+
+
+/* Role description: monochrome card style */
+.game-role-reveal{
+  color:#f5f5f0!important;
+  background:#111!important;
+  border:2px dashed #eee!important;
+  border-radius:2px!important;
+  box-shadow:none!important;
+  font-family:"Trebuchet MS",Arial,sans-serif!important;
+}
