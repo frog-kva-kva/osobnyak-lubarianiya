@@ -105,3 +105,16 @@ input[type=range]{accent-color:#fff}
 .chronicle-entry.is-personal small{color:#eee}
 .chronicle-empty{margin:12px 0;color:#aaa;text-align:center;font:14px/1.5 "Trebuchet MS",Arial,sans-serif}
 @media(max-width:700px){.chronicle-panel{margin:16px auto;padding:12px 10px}.chronicle-list{max-height:32vh}.chronicle-entry p{font-size:14px}}
+
+
+/* Настройка количества карточек ролей */
+#rolePreview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 14px;margin-top:12px}
+.role-count-row{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;padding:7px 9px;border:1px dashed #666;background:#0b0b0b;color:#eee}
+.role-count-row strong{font:600 13px "Trebuchet MS",Arial,sans-serif}
+.role-count-row input{width:58px;min-width:48px;padding:5px 4px;background:#171717;color:#fff;border:1px solid #aaa;border-radius:0;text-align:center;font:700 15px "Trebuchet MS",Arial,sans-serif}
+.role-count-row input:focus{outline:2px solid #fff;outline-offset:2px}
+.citizen-count-row{border-style:solid;background:#202020}
+.citizen-count-row output{min-width:38px;text-align:center;color:#fff;font:700 17px "Trebuchet MS",Arial,sans-serif}
+.role-count-total{grid-column:1/-1;margin:4px 0 0;color:#bbb;font:12px "Trebuchet MS",Arial,sans-serif;text-align:right}
+.role-count-total.is-over{color:#fff;font-weight:700;text-decoration:underline}
+@media(max-width:520px){#rolePreview{grid-template-columns:1fr;gap:6px}.role-count-row{padding:8px 10px}.role-count-total{text-align:left}}
